@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Space Shooter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="ui">
+            <div class="ui-item">Score: <span id="score">0</span></div>
+            <div class="ui-item">Lives: <span id="lives">3</span></div>
+            <div class="ui-item">Level: <span id="level">1</span></div>
+        </div>
+        
+        <div id="gameOver">
+            <h2>Game Over</h2>
+            <p>Final Score: <span id="finalScore">0</span></p>
+            <p>Tap to restart</p>
+        </div>
+        
+        <div id="mobileControls">
+            <div class="control-group">
+                <button class="control-btn" id="leftBtn">←</button>
+                <button class="control-btn" id="rightBtn">→</button>
+            </div>
+            <div class="control-group">
+                <button class="control-btn" id="upBtn">↑</button>
+                <button class="control-btn" id="downBtn">↓</button>
+            </div>
+            <button class="control-btn shoot-btn" id="shootBtn">FIRE</button>
+        </div>
+        
+        <div id="instructions">
+            Desktop: Arrow keys to move, SPACE to shoot<br>
+            Mobile: Use touch controls
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
