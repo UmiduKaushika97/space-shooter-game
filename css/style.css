@@ -58,7 +58,7 @@ body {
 
 #mobileControls {
     position: absolute;
-    bottom: 50px;
+    bottom: 90px;
     width: 100%;
     display: none;
     justify-content: space-between;
@@ -71,6 +71,13 @@ body {
     display: flex;
     flex-direction: column;
     gap: 10px;
+}
+
+#upBtn{
+display: none;
+}
+#downBtn{
+    display: none;
 }
 
 .control-btn {
